@@ -276,7 +276,7 @@ section .title::after {
 /* home section styling */
 .home {
     display: flex;
-    background: url("home.png") no-repeat center;
+    background: url("background.png") no-repeat center;
     height: 100vh;
     color: var(--white);
     min-height: 500px;
@@ -557,6 +557,13 @@ body.dark-mode .hire-btn:hover {
     font-size: 25px;
     font-weight: 500;
     margin: 10px 0 7px 0;
+}
+
+.projects .serv-content .card:nth-child(2) .box {
+    background: url("admin dasboard.png") no-repeat center;
+    background-size: contain;
+    background-position: center;
+    min-height: 300px;
 }
 
 /* skills section styling */

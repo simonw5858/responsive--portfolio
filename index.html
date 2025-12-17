@@ -109,25 +109,28 @@
                 <div class="card">
                     <div class="box">
                         <i class="fas fa-folder-open"></i>
-                        <div class="text">Project One</div>
+                        <div class="text">Portfolio</div>
+                        <img src="/portfolio.png" alt="" style="width: 100%; max-width: 300px; height: auto; margin: 10px 0;">
                         <p>Responsive portfolio site built with HTML, CSS and JavaScript.</p>
-                        <a href="#" class="btn">View</a>
+                        <a href="https://github.com/simonw5858/responsive--portfolio" class="btn" target="_blank" rel="noopener noreferrer">View</a>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
                         <i class="fas fa-folder-open"></i>
-                        <div class="text">Project Two</div>
-                        <p>Interactive web app demonstrating DOM manipulation and events.</p>
-                        <a href="#" class="btn">View</a>
+                        <div class="text">Admin Dashboard</div>
+                        <img src="/admin dashboard.png" alt="" style="width: 100%; max-width: 300px; height: auto; margin: 10px 0;">
+                        <p>Interactive Admin Dashboard for managing user data and analytics.</p>
+                        <a href="https://github.com/simonw5858/Dashboard" class="btn" target="_blank" rel="noopener noreferrer">View</a>
                     </div>
                 </div>
                 <div class="card">
                     <div class="box">
                         <i class="fas fa-folder-open"></i>
-                        <div class="text">Project Three</div>
-                        <p>A small JavaScript game showcasing canvas and animation techniques.</p>
-                        <a href="#" class="btn">View</a>
+                        <div class="text">AI Job Matching Platform</div>
+                        <img src="/Screenshot 2025-12-16 at 21.31.54.png" alt="" style="width: 100%; max-width: 300px; height: auto; margin: 10px 0;">
+                        <p>AI-powered job matching platform with explainable match scores and recruiter dashboard.</p>
+                        <a href="https://github.com/simonw5858/ai-job-matching-platform" class="btn" target="_blank" rel="noopener noreferrer">View</a>
                     </div>
                 </div>
             </div>
@@ -141,10 +144,11 @@
             <div class="skills-content">
                 <div class="column left">
                     <div class="text">Professional skills & experiences.</div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, ratione error est
-                        recusandae consequatur, iusto illum deleniti quidem impedit, quos quaerat quis minima sequi.
-                        Cupiditate recusandae laudantium esse, harum animi aspernatur quisquam et delectus ipsum quam
-                        alias quaerat? Quasi hic quidem illum. Ad delectus natus aut hic explicabo minus quod.</p>
+                    <p>build modern, responsive web applications using HTML, CSS, JavaScript, and TypeScript, with styling powered by Tailwind CSS and Sass.
+I specialize in React.js and Next.js, creating smooth, interactive experiences enhanced with Framer Motion.
+I focus on responsive design, accessibility (WCAG), and performance across devices and browsers.
+On the backend, I work with Express.js and MySQL, integrating scalable REST APIs.
+I enjoy turning ideas into polished, user-centered digital products.</p>
                     <a href="#">Know more !</a>
                 </div>
                 <div class="column right">
@@ -286,20 +290,26 @@ Drop me a message anytime.
                 </div>
                 <div class="column right">
                     <div class="text">Message me</div>
-                    <form action="#">
+                    <form action="https://formsubmit.co/simonwhite28@outlook.com" method="POST">
+                        <!-- FormSubmit Configuration -->
+                        <input type="hidden" name="_subject" value="New Portfolio Contact Form Submission">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="_next" value="https://simonw5858.github.io/responsive--portfolio/#contact">
+                        
                         <div class="fields">
                             <div class="field name">
-                                <input type="text" placeholder="Name" required>
+                                <input type="text" name="name" placeholder="Name" required>
                             </div>
                             <div class="field email">
-                                <input type="email" placeholder="Email" required>
+                                <input type="email" name="email" placeholder="Email" required>
                             </div>
                         </div>
                         <div class="field">
-                            <input type="text" placeholder="Subject" required>
+                            <input type="text" name="subject" placeholder="Subject" required>
                         </div>
                         <div class="field textarea">
-                            <textarea cols="30" rows="10" placeholder="Message.." required></textarea>
+                            <textarea cols="30" rows="10" name="message" placeholder="Message.." required></textarea>
                         </div>
                         <div class="button-area">
                             <button type="submit">Send message</button>
